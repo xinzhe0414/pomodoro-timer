@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 标题栏 -->
+  <div id="titlebar">
+    <span class="titlebar-icon">🍅</span>
+    <span class="titlebar-text">番茄钟</span>
+    <div class="titlebar-actions">
+      <button id="btn-minimize" title="最小化">─</button>
+      <button id="btn-close" title="关闭">✕</button>
+    </div>
+  </div>
+
+  <!-- 主内容 -->
+  <div id="container">
+    <!-- 进度环 -->
+    <div id="progress-ring">
+      <svg viewBox="0 0 200 200">
+        <circle class="bg-ring" cx="100" cy="100" r="90"></circle>
+        <circle class="progress-ring" cx="100" cy="100" r="90" id="progress-circle"></circle>
+      </svg>
+      <div id="timer-display">
+        <span id="timer-text">25:00</span>
+        <span id="session-label">工作中</span>
+      </div>
+    </div>
+
+    <!-- 次数统计 -->
+    <div id="stats">
+      <span id="count-label">今日完成：<strong id="count-today">0</strong> 个番茄</span>
+    </div>
+
+    <!-- 按钮 -->
+    <div id="controls">
+      <button id="btn-start" class="btn-primary">开始专注</button>
+      <button id="btn-pause" class="btn-secondary" style="display:none">暂停</button>
+      <button id="btn-reset" class="btn-ghost">重置</button>
+    </div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
